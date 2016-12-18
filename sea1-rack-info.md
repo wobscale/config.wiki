@@ -24,3 +24,11 @@ We have a half rack (20U).
 <tr><td> 2</td><td rowspan="2">marceline.buttslol.net (ianweller)</td></tr>
 <tr><td> 1</td></tr>
 </table>
+
+# PDU receptacles
+
+(need to document this when we recable)
+
+# Switch port assignments
+
+(need to document this when we recable)
