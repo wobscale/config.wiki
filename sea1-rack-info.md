@@ -25,6 +25,10 @@ We have a half rack (20U).
 <tr><td> 1</td></tr>
 </table>
 
+Future plans:
+* Raspberry Pi 2U will go into 9-10
+* Short tool drawer will go on the front of 18 (or should it go in 19 and the router move up to 20?)
+
 # PDU receptacles
 
 (need to document this when we recable)
