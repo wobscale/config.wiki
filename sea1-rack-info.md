@@ -14,14 +14,14 @@ We have a half rack (20U).
 <tr><td>12</td><td            ></td></tr>
 <tr><td>11</td><td            >(grg)</td></tr>
 <tr><td>10</td><td            ><code>(note: shelf from 11 protrudes here)</code></td></tr>
-<tr><td> 9</td><td            >x240 (ianweller)</td></tr>
+<tr><td> 9</td><td            >x240 (ilianaw)</td></tr>
 <tr><td> 8</td><td rowspan="2">(gmackie)</td></tr>
 <tr><td> 7</td></tr>
 <tr><td> 6</td><td            >(srd)</td></tr>
 <tr><td> 5</td><td            >(jruby)</td></tr>
 <tr><td> 4</td><td rowspan="2">(ek)</td></tr>
 <tr><td> 3</td></tr>
-<tr><td> 2</td><td rowspan="2">marceline.buttslol.net (ianweller)</td></tr>
+<tr><td> 2</td><td rowspan="2">marceline.buttslol.net (ilianaw)</td></tr>
 <tr><td> 1</td></tr>
 </table>
 
