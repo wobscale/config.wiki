@@ -5,7 +5,7 @@ We have a half rack (20U).
 <table>
 <tr><td>20</td><td            >mgmt router, bastion pi, reed's pi (front)<br>PDU (back)</td></tr>
 <tr><td>19</td><td            >edge.sea1.wobscale.website (front)<br>switch (back)</td></tr>
-<tr><td>18</td><td            ></td></tr>
+<tr><td>18</td><td            >drawer.jar</td></tr>
 <tr><td>17</td><td            ></td></tr>
 <tr><td>16</td><td            ></td></tr>
 <tr><td>15</td><td            ></td></tr>
