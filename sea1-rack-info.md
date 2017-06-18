@@ -11,7 +11,7 @@ We have a half rack (20U).
 <tr><td>15</td><td            ></td></tr>
 <tr><td>14</td><td            ></td></tr>
 <tr><td>13</td><td            ></td></tr>
-<tr><td>12</td><td            ></td></tr>
+<tr><td>12</td><td            >(srd)</td></tr>
 <tr><td>11</td><td            >(grg)</td></tr>
 <tr><td>10</td><td            ><code>(note: shelf from 11 protrudes here)</code></td></tr>
 <tr><td> 9</td><td            >x240 (ilianaw)</td></tr>
