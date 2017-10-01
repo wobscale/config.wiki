@@ -17,7 +17,7 @@ We have a half rack (20U).
 <tr><td> 9</td><td            ></td></tr>
 <tr><td> 8</td><td rowspan="2">(gmackie)</td></tr>
 <tr><td> 7</td></tr>
-<tr><td> 6</td><td            ></td></tr>
+<tr><td> 6</td><td            >(lcm)</td></tr>
 <tr><td> 5</td><td            >(jruby)</td></tr>
 <tr><td> 4</td><td rowspan="2">(ek)</td></tr>
 <tr><td> 3</td></tr>
